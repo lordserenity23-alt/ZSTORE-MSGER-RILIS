@@ -1,0 +1,2 @@
+# ZSTORE-MSGER-RILIS
+Rilis APK
